@@ -1,0 +1,14 @@
+PhenoCap
+Copyright 2026 Adam Graefe
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+"PhenoCap" is a working title. The Apache License does not grant permission to
+use the name or any logo of this project (section 6 of the license).
+
+REDCap is a trademark of Vanderbilt University. PhenoCap is an independent
+project. It is not affiliated with or endorsed by Vanderbilt University and
+contains no REDCap code.
+
+PhenoCap uses linkml-redcap, LinkML and RareLink as separate, unmodified
+dependencies under their own licenses.
